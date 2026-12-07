@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page Turner – Book Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>📚 Page Turner</h1>
+  <input id="q" type="search" placeholder="Search title or author…" aria-label="Search books">
+  <button id="cartBtn">Cart (<span id="count">0</span>)</button>
+</header>
+<section class="hero"><h2>Find your next favourite read</h2><p>Browse, search and save books to your cart.</p></section>
+<nav id="genres" aria-label="Genres"></nav>
+<main id="grid"></main>
+
+<dialog id="detail"><div id="detailBody"></div><form method="dialog"><button>Close</button></form></dialog>
+<dialog id="cart"><h3>Your cart</h3><ul id="items"></ul><p><strong>Total: $<span id="total">0.00</span></strong></p>
+  <form method="dialog"><button>Close</button></form></dialog>
+<footer>© 2026 Page Turner · Frontend demo</footer>
+<script src="script.js"></script>
+</body>
+</html>
